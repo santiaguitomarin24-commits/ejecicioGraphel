@@ -1,0 +1,267 @@
+
+/* Configuración general */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f2f2;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.contenedor {
+    width: 80%;
+    margin: auto;
+}
+
+
+/* Encabezado */
+
+header {
+    background-color: #24282b;
+    color: white;
+    min-height: 100px;
+    border-bottom: 5px solid #1293d4;
+}
+
+header .contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 95px;
+}
+
+.marca h1 {
+    font-size: 30px;
+}
+
+.marca span {
+    color: #1293d4;
+}
+
+
+/* Menú de navegación */
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav li {
+    margin: 0 19px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 16px;
+}
+
+nav a.activo {
+    color: #1293d4;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #1293d4;
+}
+
+
+/* Imagen principal */
+
+.cabecera {
+    min-height: 380px;
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.35),
+        rgba(0, 0, 0, 0.35)
+    ), url("img/cabecera.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+    color: white;
+    padding-top: 90px;
+}
+
+.cabecera h2 {
+    font-size: 55px;
+    margin-bottom: 18px;
+}
+
+.cabecera p {
+    font-size: 20px;
+    max-width: 950px;
+    margin: auto;
+}
+
+
+/* Boletín de suscripción */
+
+.boletin {
+    background-color: #24282b;
+    color: white;
+    padding: 28px 0 24px;
+}
+
+.boletin .contenedor {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10px;
+}
+
+.boletin h2 {
+    font-size: 23px;
+}
+
+.boletin form {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+
+/* Campo del correo */
+
+.boletin input {
+    width: 250px;
+    height: 34px;
+    padding: 5px;
+    border: 1px solid #999;
+    background-color: white;
+}
+
+
+/* Botón de suscripción */
+
+.boletin button {
+    height: 36px;
+    padding: 0 20px;
+    background-color: #e8491d;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.boletin button:hover {
+    background-color: #cc3912;
+}
+
+
+/* Sección de servicios */
+
+.servicios {
+    background-color: #f2f2f2;
+    padding: 28px 0 40px;
+    flex: 1;
+}
+
+.servicios .contenedor {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.caja {
+    width: 32%;
+    text-align: center;
+    padding: 0 15px;
+}
+
+.caja img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+}
+
+.caja h3 {
+    font-size: 18px;
+    margin-top: 15px;
+    margin-bottom: 16px;
+}
+
+.caja p {
+    font-size: 15px;
+    line-height: 16px;
+}
+
+
+/* Pie de página */
+
+footer {
+    background-color: #1293c7;
+    color: white;
+    text-align: center;
+    padding: 33px 20px;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+
+/* Adaptación para celulares */
+
+@media (max-width: 768px) {
+
+    header .contenedor {
+        flex-direction: column;
+        padding: 20px 0;
+        gap: 20px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav li {
+        margin: 0;
+    }
+
+    .cabecera {
+        padding: 60px 0;
+    }
+
+    .cabecera h2 {
+        font-size: 35px;
+    }
+
+    .cabecera p {
+        font-size: 17px;
+    }
+
+    .boletin .contenedor {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .boletin form {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .boletin input,
+    .boletin button {
+        width: 100%;
+    }
+
+    .servicios .contenedor {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .caja {
+        width: 100%;
+    }
+
+}
