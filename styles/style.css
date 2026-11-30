@@ -1,5 +1,5 @@
 
-/* Configuración general */
+
 
 * {
     margin: 0;
@@ -21,7 +21,7 @@ body {
 }
 
 
-/* Encabezado */
+
 
 header {
     background-color: #24282b;
@@ -46,15 +46,11 @@ header .contenedor {
 }
 
 
-/* Menú de navegación */
 
 nav ul {
     display: flex;
     list-style: none;
-}
-
-nav li {
-    margin: 0 19px;
+    gap: 35px;
 }
 
 nav a {
@@ -74,10 +70,10 @@ nav a:hover {
 }
 
 
-/* Imagen principal */
 
 .cabecera {
     min-height: 380px;
+
     background-image: linear-gradient(
         rgba(0, 0, 0, 0.35),
         rgba(0, 0, 0, 0.35)
@@ -86,13 +82,14 @@ nav a:hover {
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
+
     text-align: center;
     color: white;
     padding-top: 90px;
 }
 
 .cabecera h2 {
-    font-size: 55px;
+    font-size: clamp(28px, 4.2vw, 55px);
     margin-bottom: 18px;
 }
 
@@ -103,7 +100,6 @@ nav a:hover {
 }
 
 
-/* Boletín de suscripción */
 
 .boletin {
     background-color: #24282b;
@@ -115,7 +111,7 @@ nav a:hover {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 0 10px;
+    gap: 15px;
 }
 
 .boletin h2 {
@@ -129,18 +125,17 @@ nav a:hover {
 }
 
 
-/* Campo del correo */
+/* CAMPO DE CORREO */
 
 .boletin input {
     width: 250px;
     height: 34px;
     padding: 5px;
-    border: 1px solid #999;
+    border: 1px solid #999999;
     background-color: white;
 }
 
 
-/* Botón de suscripción */
 
 .boletin button {
     height: 36px;
@@ -156,8 +151,6 @@ nav a:hover {
 }
 
 
-/* Sección de servicios */
-
 .servicios {
     background-color: #f2f2f2;
     padding: 28px 0 40px;
@@ -166,11 +159,14 @@ nav a:hover {
 
 .servicios .contenedor {
     display: flex;
-    justify-content: flex-start;
+    justify-content: space-between;
 }
 
+
+/* CAJAS DE LOS SERVICIOS */
+
 .caja {
-    width: 32%;
+    width: 33.33%;
     text-align: center;
     padding: 0 15px;
 }
@@ -189,11 +185,11 @@ nav a:hover {
 
 .caja p {
     font-size: 15px;
-    line-height: 16px;
+    line-height: 17px;
 }
 
 
-/* Pie de página */
+
 
 footer {
     background-color: #1293c7;
@@ -207,61 +203,4 @@ footer p {
 }
 
 
-/* Adaptación para celulares */
 
-@media (max-width: 768px) {
-
-    header .contenedor {
-        flex-direction: column;
-        padding: 20px 0;
-        gap: 20px;
-    }
-
-    nav ul {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 15px;
-    }
-
-    nav li {
-        margin: 0;
-    }
-
-    .cabecera {
-        padding: 60px 0;
-    }
-
-    .cabecera h2 {
-        font-size: 35px;
-    }
-
-    .cabecera p {
-        font-size: 17px;
-    }
-
-    .boletin .contenedor {
-        flex-direction: column;
-        gap: 20px;
-        text-align: center;
-    }
-
-    .boletin form {
-        width: 100%;
-        flex-direction: column;
-    }
-
-    .boletin input,
-    .boletin button {
-        width: 100%;
-    }
-
-    .servicios .contenedor {
-        flex-direction: column;
-        gap: 30px;
-    }
-
-    .caja {
-        width: 100%;
-    }
-
-}
